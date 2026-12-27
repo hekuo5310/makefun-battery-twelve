@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// The submitted sentence, kept verbatim.
+// The submitted sentence, kept exactly as written.
 const line = "I'm not dying at 12%; I'm retiring early, because you ignored my 20% warning like it was a terms-and-conditions update.";
 
 // Re-check the kit gate at runtime so a bad edit fails here, not later.
